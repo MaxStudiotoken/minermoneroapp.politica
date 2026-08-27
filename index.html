@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad · MaxStudio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', -apple-system, sans-serif; }
+        body { background: #070a10; color: #eef2f6; display: flex; justify-content: center; align-items: center; min-height: 100vh; padding: 20px; }
+        .container { max-width: 800px; width: 100%; background: #0d111a; border-radius: 32px; padding: 35px 40px; border: 1px solid #1a2330; }
+        h1 { font-size: 2.2rem; background: linear-gradient(145deg, #f5e7c8, #d9b86c); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 6px; }
+        .sub { color: #7d8da3; font-size: 0.9rem; margin-bottom: 25px; border-bottom: 1px solid #1a2330; padding-bottom: 15px; }
+        h2 { color: #f2a900; font-size: 1.2rem; margin: 20px 0 8px 0; }
+        p { color: #b2c2d8; font-size: 0.9rem; line-height: 1.7; margin-bottom: 10px; }
+        ul { color: #b2c2d8; font-size: 0.9rem; line-height: 1.8; padding-left: 20px; margin-bottom: 12px; }
+        ul li { list-style: none; }
+        ul li::before { content: "• "; color: #f2a900; }
+        .badge { display: inline-block; background: #4cd96422; color: #4cd964; padding: 2px 14px; border-radius: 30px; font-size: 0.75rem; border: 1px solid #4cd96444; }
+        .badge.no { background: #e74c3c22; color: #e74c3c; border-color: #e74c3c44; }
+        table { width: 100%; border-collapse: collapse; margin: 12px 0 16px 0; font-size: 0.85rem; }
+        th { text-align: left; color: #f2a900; padding: 8px 12px; border-bottom: 1px solid #25303e; }
+        td { padding: 8px 12px; border-bottom: 1px solid #1a2330; color: #b2c2d8; }
+        .yes { color: #4cd964; font-weight: 600; }
+        .no { color: #e74c3c; font-weight: 600; }
+        .footer { margin-top: 25px; padding-top: 15px; border-top: 1px solid #1a2330; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: 0.75rem; color: #4f637c; }
+        .footer a { color: #f2a900; text-decoration: none; }
+        .footer a:hover { text-decoration: underline; }
+        .btn-back { display: inline-block; background: #f2a900; color: #0b0e14; padding: 10px 28px; border-radius: 60px; text-decoration: none; font-weight: 600; font-size: 0.9rem; transition: 0.3s; border: none; cursor: pointer; }
+        .btn-back:hover { transform: scale(1.03); box-shadow: 0 0 30px #f2a90055; }
+        .center { text-align: center; margin-top: 20px; }
+        @media (max-width: 600px) { .container { padding: 20px; } h1 { font-size: 1.6rem; } table { font-size: 0.7rem; } th, td { padding: 5px 8px; } }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🔒 Política de Privacidad</h1>
+    <div class="sub">MaxStudio Monero Miner · Última actualización: 27 de agosto de 2026</div>
+
+    <p><strong>📌 Resumen:</strong> Esta app <strong>NO recopila, almacena ni transmite ningún dato personal</strong>. Tu privacidad está 100% protegida.</p>
+
+    <h2>❌ Información que NO recopilamos</h2>
+    <ul>
+        <li>Datos personales (nombre, email, teléfono)</li>
+        <li>Ubicación GPS</li>
+        <li>Contactos, fotos o archivos</li>
+        <li>Historial de navegación</li>
+        <li>Identificadores de dispositivo (IMEI, Android ID)</li>
+        <li>Cookies o sistemas de seguimiento</li>
+        <li>Dirección IP</li>
+    </ul>
+
+    <h2>✅ ¿Qué información se procesa?</h2>
+    <p>La <strong>dirección de Monero (XMR)</strong> que el usuario introduce voluntariamente para la minería.</p>
+    <ul>
+        <li>Se usa <strong>exclusivamente</strong> para conectar con el pool de minería</li>
+        <li><strong>NO se almacena</strong> en servidores de MaxStudio</li>
+        <li><strong>NO se comparte</strong> con terceros</li>
+        <li>Solo se guarda en el <strong>dispositivo del usuario</strong> (localStorage)</li>
+    </ul>
+
+    <h2>📊 Datos de minería</h2>
+    <table>
+        <tr><th>Dato</th><th>¿Se almacena?</th></tr>
+        <tr><td>Hashrate (H/s)</td><td class="no">❌ NO</td></tr>
+        <tr><td>Shares</td><td class="no">❌ NO</td></tr>
+        <tr><td>Ganancias estimadas</td><td class="no">❌ NO</td></tr>
+        <tr><td>Tiempo de minería</td><td class="no">❌ NO</td></tr>
+    </table>
+    <p><small style="color:#4f637c;">Estos datos son <strong>efímeros</strong> y se pierden al cerrar la app.</small></p>
+
+    <h2>🔗 Conexiones a terceros</h2>
+    <p>La app se conecta a <strong>pools de minería</strong> (MoneroOcean, SupportXMR, etc.) para ejecutar el minado. Solo se envía la dirección XMR del usuario para asignar recompensas.</p>
+    <p><span class="badge">✅ No hay servidores propios de MaxStudio</span></p>
+
+    <h2>📱 Permisos</h2>
+    <table>
+        <tr><th>Permiso</th><th>¿Se usa?</th></tr>
+        <tr><td>Internet</td><td class="yes">✅ Sí (para minería)</td></tr>
+        <tr><td>Almacenamiento</td><td class="no">❌ No</td></tr>
+        <tr><td>Ubicación</td><td class="no">❌ No</td></tr>
+        <tr><td>Cámara / Micrófono</td><td class="no">❌ No</td></tr>
+        <tr><td>Contactos</td><td class="no">❌ No</td></tr>
+    </table>
+
+    <h2>💾 Almacenamiento local</h2>
+    <p>La app puede guardar en el dispositivo del usuario (localStorage):</p>
+    <ul>
+        <li><strong>Dirección XMR</strong> → Para no tener que reintroducirla</li>
+        <li><strong>Ganancias acumuladas</strong> → Para mantener el progreso</li>
+    </ul>
+    <p><span class="badge">✅ Estos datos <strong>NUNCA</strong> salen del dispositivo</span></p>
+
+    <h2>📢 Publicidad</h2>
+    <p><span class="badge">❌ NO</span> se utiliza publicidad. <span class="badge">❌ NO</span> se comparten datos con redes publicitarias.</p>
+
+    <h2>👶 Menores de edad</h2>
+    <p>La app <strong>no está dirigida a menores de 13 años</strong>. No recopilamos información de menores.</p>
+
+    <h2>📧 Contacto</h2>
+    <p>Email: <strong style="color:#f2a900;">privacy@maxstudio.com</strong></p>
+    <p>GitHub: <a href="https://github.com/MaxStudiotoken" style="color:#f2a900;" target="_blank">MaxStudiotoken</a></p>
+
+    <div class="center">
+        <a href="#" class="btn-back" onclick="window.close(); return false;">← Volver a la app</a>
+    </div>
+
+    <div class="footer">
+        <span>MaxStudio · Innovación, Arte Digital, Ciberseguridad y Conocimiento</span>
+        <span>Hecho 100% a mano · Desde 2022</span>
+    </div>
+
+</div>
+
+</body>
+</html>
